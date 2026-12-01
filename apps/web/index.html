@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CryptoTrains</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand"><span class="logo">▣</span> CryptoTrains <span class="tag">prototype</span></div>
+      <div class="wallet" id="wallet"></div>
+    </header>
+    <nav class="tabs" id="tabs">
+      <button data-tab="yard" class="active">Yard</button>
+      <button data-tab="depot">Depot</button>
+      <button data-tab="office">Ticket office</button>
+    </nav>
+    <main id="view"></main>
+    <dialog id="modal"></dialog>
+    <footer class="foot">
+      Offline prototype: wallet, balances and rolls are simulated in your browser. Same rules as <code>packages/core</code>.
+      <button id="skip" class="ghost">Skip 6 hours ⏩</button>
+      <button id="reset" class="ghost">Reset</button>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
