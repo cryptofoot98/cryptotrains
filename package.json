@@ -1,0 +1,13 @@
+{
+  "name": "cryptotrains",
+  "private": true,
+  "version": "0.1.0",
+  "description": "CryptoTrains: an NFT play-to-earn railway game",
+  "workspaces": ["packages/*", "apps/*", "contracts"],
+  "scripts": {
+    "test": "npm run test -w @cryptotrains/core && npm run test -w contracts",
+    "sim": "npm run sim -w @cryptotrains/sim",
+    "dev": "npm run dev -w @cryptotrains/web",
+    "build": "npm run build -w @cryptotrains/web"
+  }
+}
